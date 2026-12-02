@@ -16,7 +16,16 @@ Webapp om gitaaropnames om te zetten in korte, loopende MP3's voor mijn HTML-spe
 
 ## Een tab per spel
 
-Elk spel heeft een eigen tab: Tandem, Kronkels, Noodlanding, Aether Arena, Lumen Tunnelrace, 404: Will Found, Domination, Flippin Pippin, Buro Bolides en Nano Evolutie. Daarnaast is er **Algemeen** voor muziek die nog nergens bij hoort. Het getal op een tab is het aantal geüploade tracks.
+Elk spel heeft een eigen tab met een thumbnail. Daarnaast is er **Algemeen** voor muziek die nog nergens bij hoort. Het getal op een tab is het aantal geüploade tracks.
+
+| | | | |
+|---|---|---|---|
+| ![Tandem](thumbs/tandem.jpg)<br>**Tandem** · 17 plekken | ![Kronkels](thumbs/kronkels.jpg)<br>**Kronkels** · 6 | ![Aethari](thumbs/aethari.jpg)<br>**Aethari** · 13 | ![TowerDefends](thumbs/towerdefends.jpg)<br>**TowerDefends** · 9 |
+| ![FighterDudes](thumbs/fighterdudes.jpg)<br>**FighterDudes** · 13 | ![Warpath 2026](thumbs/warpath2026.jpg)<br>**Warpath 2026** · 7 | ![Noodlanding](thumbs/noodlanding.jpg)<br>**Noodlanding** · 11 | ![Aether Arena](thumbs/aether-arena.jpg)<br>**Aether Arena** · 8 |
+| ![Lumen Tunnelrace](thumbs/tunnelrace.jpg)<br>**Lumen Tunnelrace** · 7 | ![404: Will Found](thumbs/adventure.jpg)<br>**404: Will Found** · 8 | ![Domination](thumbs/domination.jpg)<br>**Domination** · 4 | ![Flippin Pippin](thumbs/flippinpippin.jpg)<br>**Flippin Pippin** · 5 |
+| ![Buro Bolides](thumbs/buro-bolides.jpg)<br>**Buro Bolides** · 4 | ![Nano Evolutie](thumbs/nano-evolutie.jpg)<br>**Nano Evolutie** · 4 | | |
+
+Nieuw in deze versie: **Aethari** (een plek per hoofdstuk), **TowerDefends** (het hoofdthema wordt `music/theme.mp3` en werkt meteen), **FighterDudes** (een plek per level en voor de bazen) en **Warpath 2026**.
 
 **Volgorde aanpassen:** sleep een tab naar een andere plek, of klik **↔ Volgorde** en gebruik ◀ ▶. Met ✕ verberg je een spel en met 👁 haal je het terug. **Standaardvolgorde** zet alles terug. De volgorde wordt per browser onthouden.
 
@@ -110,6 +119,10 @@ Het token blijft in je browser en gaat alleen naar `api.github.com`. Zet het noo
 
 <img src="docs/screenshots/08-mobiel.png" alt="Mobiele weergave" width="300">
 
+## Vormgeving
+
+Donkerblauw met neongloed en oranje accenten, met een equalizer in de kop die meebeweegt met de muziek die je afspeelt. De tekeningen zijn zelf gemaakt in SVG: een akoestische gitaar, golvende notenbalken met sleutel en noten, en de toneelmaskers (vrolijk en duister) voor de sfeer. Lettertype: Barlow.
+
 ## Bestanden
 
 | Bestand | Wat |
@@ -117,6 +130,7 @@ Het token blijft in je browser en gaat alleen naar `api.github.com`. Zet het noo
 | `index.html` | De app |
 | `stemkastje.html` | Het stemkastje |
 | `audio/` | Geüploade MP3's en `muziek.json` (verschijnt na de eerste upload) |
+| `thumbs/` | Thumbnail per spel (480×270), uit de schermafbeeldingen van de spellen zelf |
 | `docs/screenshots/` | Afbeeldingen voor deze README |
 
 De MP3-encoder is [lamejs](https://github.com/zhuker/lamejs), geladen van cdnjs.
